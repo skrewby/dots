@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-sudo pacman -S --noconfirm --needed lsd bat ghostty unzip curl yazi diff-so-fancy tmux
+sudo pacman -S --noconfirm --needed zsh lsd bat ghostty unzip curl yazi diff-so-fancy tmux
 
 # NeoVim build prerequisites
 sudo pacman -S --noconfirm --needed base-devel cmake ninja curl git
